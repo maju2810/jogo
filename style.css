@@ -1,0 +1,53 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #282c34; /* Fundo escuro */
+    color: #310606; /* Texto claro */
+}
+
+header {
+    background-color: #8f8687; /* Cor vibrante do cabeçalho */
+    color: #ffffff; /* Texto branco */
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 20px;
+    border: 1px solid #ff6b81; /* Borda vibrante */
+    padding: 15px;
+    background-color: #1e1e1e; /* Fundo das seções */
+}
+
+.pista-img {
+    max-width: 100%; /* Ajusta a imagem para caber na seção */
+    height: auto; /* Mantém a proporção da imagem */
+    border: 1px solid #ff6b81; /* Borda das imagens */
+    margin-bottom: 10px; /* Espaçamento abaixo da imagem */
+}
+
+button {
+    background-color: #1e90ff; /* Cor vibrante dos botões */
+    color: #ffffff; /* Texto dos botões */
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: background-color 0.3s; /* Transição suave */
+}
+
+button:hover {
+    background-color: #007bff; /* Cor ao passar o mouse */
+}
+
+footer {
+    text-align: center;
+    padding: 10px 0;
+    background-color: #ff4757; /* Fundo do rodapé */
+    color: #ffffff; /* Texto branco */
+}

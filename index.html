@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Jogo de Assassinato</title>
+</head>
+<body>
+    <header>
+        <h1>Jogo de Assassinato</h1>
+    </header>
+
+    <main>
+        <section id="introducao">
+            <h2>Introdução</h2>
+            <p>Você é um detetive encarregado de resolver um assassinato misterioso. Interaja com as testemunhas e descubra quem é o culpado!</p>
+        </section>
+
+        <section id="pistas">
+            <h2>Pistas</h2>
+            <ul>
+                <li>
+                    <img src="bilhete.jpg" alt="Bilhete" class="pista-img">
+                    <p>Pista 1: Um bilhete encontrado na cena do crime.</p>
+                </li>
+                <li>
+                    <img src="impressao.jpg" alt="Impressões Digitais" class="pista-img">
+                    <p>Pista 2: Impressões digitais no copo.</p>
+                </li>
+                <li>
+                    <img src="testemunha.jpg" alt="Testemunha" class="pista-img">
+                    <p>Pista 3: Testemunhas ouviram uma briga.</p>
+                </li>
+            </ul>
+        </section>
+
+        <section id="testemunhas">
+            <h2>Testemunhas</h2>
+            <button onclick="interagir('testemunha1')">Testemunha 1: João</button>
+            <button onclick="interagir('testemunha2')">Testemunha 2: Maria</button>
+            <button onclick="interagir('testemunha3')">Testemunha 3: Carlos</button>
+            <button onclick="interagir('testemunha4')">Testemunha 4: Ana</button>
+            <button onclick="interagir('testemunha5')">Testemunha 5: Lucas</button>
+        </section>
+
+        <section id="acusacao">
+            <h2>Faça sua Acusação</h2>
+            <button onclick="fazerAcusacao('João')">Acusar João</button>
+            <button onclick="fazerAcusacao('Maria')">Acusar Maria</button>
+            <button onclick="fazerAcusacao('Carlos')">Acusar Carlos</button>
+            <button onclick="fazerAcusacao('Ana')">Acusar Ana</button>
+            <button onclick="fazerAcusacao('Lucas')">Acusar Lucas</button>
+        </section>
+
+        <section id="resultado">
+            <h2>Resultado</h2>
+            <p id="mensagem"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Jogo de Assassinato</p>
+    </footer>
+
+    <script>
+        const assassino = 'Carlos'; // Define o assassino
+
+        function interagir(testemunha) {
+            let mensagem = '';
+            switch (testemunha) {
+                case 'testemunha1':
+                    mensagem = 'João viu alguém sair correndo da cena do crime!';
+                    break;
+                case 'testemunha2':
+                    mensagem = 'Maria ouviu gritos e uma discussão antes do crime.';
+                    break;
+                case 'testemunha3':
+                    mensagem = 'Carlos disse que viu uma sombra estranha na esquina.';
+                    break;
+                case 'testemunha4':
+                    mensagem = 'Ana mencionou que viu uma pessoa com uma jaqueta vermelha.';
+                    break;
+                case 'testemunha5':
+                    mensagem = 'Lucas ouviu um carro acelerando rapidamente após o crime.';
+                    break;
+                default:
+                    mensagem = 'Nada encontrado.';
+            }
+            document.getElementById('mensagem').innerText = mensagem;
+        }
+
+        function fazerAcusacao(suspeito) {
+            let resultado = '';
+            if (suspeito === assassino) {
+                resultado = `Você acusou ${suspeito}. Parabéns! Você encontrou o assassino!`;
+            } else {
+                resultado = `Você acusou ${suspeito}. Infelizmente, você está errado. O assassino é ${assassino}.`;
+            }
+            document.getElementById('mensagem').innerText = resultado;
+        }
+    </script>
+</body>
+</html>
